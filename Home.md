@@ -7,14 +7,3 @@
 ### Garcia Rojas Luis Diego
 ### Garro Campos Carlos Akión
 
-
-
-## _**BP Game**_
-## Back tracking
-
-## PathFindig A*
-
-## _**Genetic Puzzle**_
-## Genetic Algorithm
-
-# Descripcion de los patrones de de diseño desarollados.
