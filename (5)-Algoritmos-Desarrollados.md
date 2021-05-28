@@ -1,4 +1,8 @@
 # Backtracking
+Es una técnica algorítmica para resolver problemas de forma recursiva al tratar de construir una solución de forma incremental, una pieza a la vez, eliminando aquellas soluciones que no satisfacen las restricciones del problema en cualquier momento. 
+
+Dentro de BpGame se implementa para la resolución de la ruta mas corta entre la bola y la cancha del jugador, donde se procesa una matriz binaria,un punto de inicio y punto de destino. En el caso de la matriz binaria, los ceros simbolizan obstáculos y los unos espacios disponibles, por lo que el backtracking toma en cuenta las celdas adyacentes del punto de inicio para ir paso a paso encontrando el camino y eliminando de la ruta los finales los espacios que no satisfacen las condiciones. 
+
 
 # Pathfinding A*
 El algoritmo Pathfinding es un algoritmo de tipo búsqueda muy utilizado para encontrar la ruta más corta, una de sus variantes es el Pathfinding A* que el mismo es similar al algoritmo Dijkstra pero A* utiliza una heurística para estimar la probabilidad de que cada nodo esté cerca de la meta, con el fin de tomar la mejor decisión.  El Pathfinding A* es un algoritmo muy utilizado en videojuegos debido a que es preciso, rápido y eficiente, aunque sacrifique encontrar la mejor opción por una cercana a ella.
