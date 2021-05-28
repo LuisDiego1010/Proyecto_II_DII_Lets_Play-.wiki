@@ -2,6 +2,7 @@
 
 # Pathfinding A*
 El algoritmo Pathfinding es un algoritmo de tipo búsqueda muy utilizado para encontrar la ruta más corta, una de sus variantes es el Pathfinding A* que el mismo es similar al algoritmo Dijkstra pero A* utiliza una heurística para estimar la probabilidad de que cada nodo esté cerca de la meta, con el fin de tomar la mejor decisión.  El Pathfinding A* es un algoritmo muy utilizado en videojuegos debido a que es preciso, rápido y eficiente, aunque sacrifique encontrar la mejor opción por una cercana a ella.
+
 En BP  Game este algoritmo es utilizado para mostrar al jugador 1 la ruta más corta para anotar un gol, para ello se divide en campo en un matriz que contiene los obstáculos, el balón y la meta que en este caso sería la meta. Se utiliza tres variables f, g y h.
 Donde g es el costo del movimiento vertical (10) o horizontal (14), h es coste el coste de movimiento estimado para pasar del cuadrado donde se encuentra el balón a la meta , y f es la suma de las anteriores. Además se crean dos lista una lista abierta donde se almacena el nodo de partida y los nodos vecinos de esto y otra cerrada donde se va almacenando los nodos más óptimos.
  
