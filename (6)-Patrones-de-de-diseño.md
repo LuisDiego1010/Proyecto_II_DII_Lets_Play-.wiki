@@ -1,1 +1,2 @@
-a
+# Singleton
+Un Patron de diseño pensado para entregar la misma instancia de una clase a todo lo que necesite de una instancia de la clase. En el proyecto fue utilizado para los sockets que conectan el servidor y el cliente y hace no perder la conexión entre ellos aun cuando no se guarde la referencia explicita.
