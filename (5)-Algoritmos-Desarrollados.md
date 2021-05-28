@@ -18,12 +18,8 @@
 ## setBacktracking
 ### Encargado de iniciar la matriz binaria con todos los elementos disponibles para agregar objetos.
 
-
-
-
-
-
-
+## Collision
+### Collision es una clase que contiene una serie de algoritmos encargados de detectar cuando un Sprite toca otro, esta clase es una adaptación de un tutorial de internet de Sonar Systems (https://www.youtube.com/watch?v=g5hFOANHjlQ) el cuál fue de mucha ayuda para realizar las colisiones de los bordes, goles y colisiones con obstáculos.
 
 
 # Algoritmos desarrollas en Genetic Puzzle: 
