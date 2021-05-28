@@ -24,10 +24,10 @@ La creacion de Filas por herencia se da apartir de las mismas filas de progenito
 [[https://github.com/LuisDiego1010/Proyecto_II_DII_Lets_Play-/blob/main/Wiki/Creacion%20por%20herencia%20de%20una%20fila.png]]
 En este se toma n/2 cantidad de unos (gen activo) presentes en la fila madre y se aplica al gen del nuevo individuo. Lo mismo sucede con el gen de padre, nada más que de este se toma la cantidad de unos desde n/2 hasta n, de tal forma que los primeros n/2 genes son dados por la madre, y los restantes por el padre.
 
-##Calculo de fitness
+## Calculo de fitness
 
 Para el calculo del fitnes con el que despues se clasificaran los genes se hace uso de la informacion que fue recolectada en el cliente. En esta implementacion se decidio hacer el calculo del fitness por columna de tal forma que sumando el fitnes de las columnas se consigue el fitnes del individuo. El calculo del fitnes por columna se hace identificando el fitnes de cada elemento segun su posicion en la columa y en la fila y obteniendo la diferencia de sus valores RGB con los valores totales que deberia de haber en la fila.
 [[https://github.com/LuisDiego1010/Proyecto_II_DII_Lets_Play-/blob/main/Wiki/Calculo%20de%20fitness.png]]
 Tomando como ejemplo el algoritmo con el que se calcula para esta implementacion: el RFit es el fit que le corresponde 1 de la fila segun la posicion que tenga en el genoma. Para este caso considerando que si dos subimagenes son iguales estas pueden intercambiar posiciones y seguir, visualmente, siendo una solucion pero por posicion no es la imagen original, por ello la funcion de determinacion de fitnes no llegara a ser 0, para asi lograr llegar a varias resultados que pueden o no ser validos.
 
-##Calculo de mutacion e inversion.
+## Calculo de mutacion e inversion.
