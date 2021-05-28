@@ -1,9 +1,11 @@
 # Backtracking
 
-# Pathfinding
+# Pathfinding A*
+El algoritmo Pathfinding es un algoritmo de tipo búsqueda muy utilizado para encontrar la ruta más corta, una de sus variantes es el Pathfinding A* que el mismo es similar al algoritmo Dijkstra pero A* utiliza una heurística para estimar la probabilidad de que cada nodo esté cerca de la meta, con el fin de tomar la mejor decisión.   
 
+El Pathfinding A* es un algoritmo muy utilizado en videojuegos debido a que es preciso, rápido y eficiente, aunque sacrifique encontrar la mejor opción por una cercana a ella.
 # Genetic Algorithm
-El algoritmo genetico es un tipo de algoritmo que simula la seleccion natural. En este se crea un algoritmo que va creando soluciones y clasificandoslas respecto a que tan buenas soluciones son. Cada grupo de soluciones es una generacion, y cada generacion dependera de la informacion de la generacion anterior. Cada Solucion en una generacion es conocida como individuo y la representacion de sus genes dentro de los sistemas informaticos se da por medio de bit, donde cada bit representa la aparicion de un gen especifico.
+El algoritmo genetico es un tipo de algoritmo que simula la selección natural. En este se crea un algoritmo que va creando soluciones y clasificándolas respecto a que tan buenas soluciones son. Cada grupo de soluciones es una generación, y cada generación dependerá de la información de la generacion anterior. Cada Solucion en una generacion es conocida como individuo y la representacion de sus genes dentro de los sistemas informaticos se da por medio de bit, donde cada bit representa la aparicion de un gen especifico.
 ## Creacion de genes (Filas)
 Dentro de Genetic Puzzle los individuos representan las posibles soluciones que tiene el ordenamiento. El ordenamiento de las sub imagenes se realizara por filas, por lo que cada Individuo tendra una cantidad de genes equivalente a la cantidad de filas en las que se dividio la imagen y cada gen sera compuesto por una representacion de filas*columnas, donde se pondran con un 1, representando que esta presente esa sub imagen en esa fila hasta un maximo segun la cantidad de columnas en que se subidividio la imagen.
 La creacion de Filas se ejemplefica en la siguiente imagen:
