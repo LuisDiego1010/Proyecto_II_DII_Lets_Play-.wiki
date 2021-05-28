@@ -8,11 +8,6 @@
 ### Garro Campos Carlos Akión
 
 
-# Diagrama de clases.
-
-# Descripcion detallada de las estrucutras de datos desarolladas.
-
-# Descripcion detallada de los algoritmos desarollados.
 
 ## _**BP Game**_
 ## Back tracking
