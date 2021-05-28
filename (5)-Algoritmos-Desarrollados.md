@@ -12,6 +12,19 @@
 ### En BP  Game este algoritmo es utilizado para mostrar al jugador 1 la ruta más corta para anotar un gol, para ello se divide en campo en un matriz que contiene los obstáculos, el balón y la meta que en este caso sería la meta. Se utiliza tres variables f, g y h.
 ### Donde g es el costo del movimiento vertical (10) o horizontal (14), h es coste el coste de movimiento estimado para pasar del cuadrado donde se encuentra el balón a la meta , y f es la suma de las anteriores. Además se crean dos lista una lista abierta donde se almacena el nodo de partida y los nodos vecinos de esto y otra cerrada donde se va almacenando los nodos más óptimos que se deben seguir para llegar a la meta.
 
+## setPlayers 
+### Este algoritmo recibe un numero entero de cuantos obstáculos se quieren distribuir por el tablero, entonces seguidamente crea las posiciones aleatorias de cada uno de los objetos y ademas agrega a la matriz binaria el lugar donde se encuentra cada uno de los objetos creados.
+
+## setBacktracking
+### Encargado de iniciar la matriz binaria con todos los elementos disponibles para agregar objetos.
+
+
+
+
+
+
+
+
 
 # Algoritmos desarrollas en Genetic Puzzle: 
 
