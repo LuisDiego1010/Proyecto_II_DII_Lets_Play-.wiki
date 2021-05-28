@@ -4,5 +4,6 @@
 * ###  Distribución de historias de usuarios.
 * ###  Plan de iteraciones que agrupan cada bloque de historias de usuarios verás desarrollo incremental
 * ###  Descomposición de cada historia de usuario en tareas.
+* ###  Asignación del trabajo entre los diferentes integrantes del equipo.
 
-## [Jira admin project](https://project2letsplay.atlassian.net/jira/software/projects/PIDLP/boards/1)
+## [Planificacion Jira](https://project2letsplay.atlassian.net/jira/software/projects/PIDLP/boards/1)
