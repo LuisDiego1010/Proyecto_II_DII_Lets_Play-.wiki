@@ -23,7 +23,7 @@
 
 ### Además es importante mencionar que la conformación del algoritmo del backtracking fue una adaptación del código tomado de:
 https://www.geeksforgeeks.org/rat-in-a-maze-problem-when-movement-in-all-possible-directions-is-allowed/?ref=rp
-
+https://www.geeksforgeeks.org/shortest-path-from-a-source-cell-to-a-destination-cell-of-a-binary-matrix-through-cells-consisting-only-of-1s/?ref=rp
 
 # Algoritmos desarrollas en Genetic Puzzle: 
 
