@@ -21,6 +21,9 @@
 ## Collision
 ### Collision es una clase que contiene una serie de algoritmos encargados de detectar cuando un Sprite toca otro, esta clase es una adaptación de un tutorial de internet de Sonar Systems (https://www.youtube.com/watch?v=g5hFOANHjlQ) el cuál fue de mucha ayuda para realizar las colisiones de los bordes, goles y colisiones con obstáculos.
 
+### Además es importante mencionar que la conformación del algoritmo del backtracking fue una adaptación del código tomado de 
+https://www.geeksforgeeks.org/rat-in-a-maze-problem-when-movement-in-all-possible-directions-is-allowed/?ref=rp
+
 
 # Algoritmos desarrollas en Genetic Puzzle: 
 
